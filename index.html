@@ -1125,7 +1125,7 @@ var Studio = (function () {
 
   /* ---------- Paiement (Moov Money / MTN MoMo Bénin via FedaPay) ---------- */
   const PRIX_CV = 450;                                      // FCFA
-  const FEDAPAY_CLE_PUBLIQUE = "pk_live_bYqF5AAiSU0p5n4NvvIknrEv"; // pk_sandbox_... (test) puis pk_live_... (réel)
+  const FEDAPAY_CLE_PUBLIQUE = "pk_live_ratT5hRyzEX5NRL1JU9o6DWN"; // pk_sandbox_... (test) puis pk_live_... (réel)
   let donneesCV = null, paiementEnCours = false;
   function chargement(on) { $("gen-load").style.display = on ? "flex" : "none"; if (on) $("cv-form").style.display = "none"; }
   function nettoyerFedaPay() {   // ferme toute fenêtre / page FedaPay restée ouverte après le paiement
